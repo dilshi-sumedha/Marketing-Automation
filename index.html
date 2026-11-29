@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Marketing Automation — Dilshi Sumedha</title>
-<meta name="description" content="Marketing automation that connects your tools and does the repetitive work — built with n8n, Make, HubSpot, ManyChat and Claude.">
+<meta name="description" content="Workloads that can run on autopilot should, freeing you up to focus on revenue. Workflow templates built with n8n, Make and Zapier.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,62 +111,81 @@ a{color:inherit}
   background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--glass-border);
   box-shadow:var(--shadow-sm);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
 .tool:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.tool svg{width:26px;height:22px;flex:none;display:block}
+.tool-ic{width:24px;height:24px;flex:none;display:block}
 .tool span{font-weight:600;font-size:.98rem;letter-spacing:-.01em;color:var(--ink)}
 
-/* ============================================================ BLOG GRID */
+/* ============================================================ TEMPLATES */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .section{margin-top:clamp(80px,12vw,150px)}
-.section-head{max-width:720px}
-.section-head .eyebrow{font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
-.section-head h2{font-family:var(--display);font-weight:200;font-size:clamp(2rem,4.4vw,3.3rem);
-  line-height:1.04;letter-spacing:-.03em;margin-top:14px}
-.section-head p{max-width:52ch;margin-top:16px;color:var(--ink-soft);font-size:clamp(1rem,1.4vw,1.1rem);line-height:1.6}
+.templates{text-align:center}
+.templates-title{font-family:var(--display);font-weight:200;font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.04;letter-spacing:-.03em}
+.finder{display:flex;gap:12px;max-width:640px;margin:clamp(24px,3vw,36px) auto 0;padding:8px;border-radius:100px;
+  background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--glass-border);box-shadow:var(--shadow-sm)}
+.finder label{position:relative;display:flex;align-items:center}
+.finder svg{position:absolute;width:18px;height:18px;stroke:var(--ink-soft);stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.finder-search{flex:1;min-width:0}
+.finder-search svg{left:16px}
+.finder-cat svg{right:14px}
+.finder input,.finder select{font:inherit;font-size:.98rem;color:var(--ink);border:1px solid transparent;border-radius:100px;
+  background:rgba(255,255,255,.7);height:48px;transition:border-color .25s ease,box-shadow .25s ease,background .25s ease}
+.finder input{width:100%;padding:0 18px 0 44px}
+.finder input::placeholder{color:var(--ink-faint)}
+.finder input::-webkit-search-cancel-button{cursor:pointer}
+.finder select{appearance:none;-webkit-appearance:none;cursor:pointer;font-weight:600;padding:0 42px 0 18px;min-width:180px}
+.finder input:focus,.finder select:focus{outline:none;border-color:var(--ink);background:#fff;box-shadow:0 0 0 4px rgba(132,205,238,.45)}
+.template-grid{margin-top:clamp(32px,4vw,52px);display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;text-align:left}
+.template-grid:empty{display:none}
+.template-empty{margin-top:28px;font-size:.92rem;color:var(--ink-soft)}
+.template-empty[hidden]{display:none}
 
-.blog-grid{margin-top:clamp(32px,4vw,52px);
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
-.post{
-  display:flex;flex-direction:column;text-decoration:none;color:inherit;
-  background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--glass-border);
-  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-sm);
-  transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease}
-.post:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
-.post-cover{position:relative;aspect-ratio:16/10;overflow:hidden;
-  background:linear-gradient(135deg,#dff1fc 0%,#a9d8f1 100%)}
-.post:nth-child(2) .post-cover{background:linear-gradient(135deg,#e9f4fd 0%,#bfe2f6 100%)}
-.post:nth-child(3) .post-cover{background:linear-gradient(135deg,#dcecfb 0%,#c7d2f3 100%)}
-.post:nth-child(4) .post-cover{background:linear-gradient(135deg,#dcebff 0%,#aecbfa 100%)}
-.post:nth-child(5) .post-cover{background:linear-gradient(135deg,#fde8df 0%,#bfe0f2 100%)}
-.post-cover::after{content:"";position:absolute;inset:0;
-  background:radial-gradient(120% 80% at 100% 0,rgba(255,255,255,.5),transparent 60%)}
-.post-cover img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
-.post-tag{position:absolute;z-index:2;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;
-  font-size:.72rem;font-weight:600;letter-spacing:.02em;color:var(--ink);
-  background:rgba(255,255,255,.82);backdrop-filter:blur(6px);border:1px solid var(--glass-border);
-  padding:6px 12px;border-radius:100px}
-.post-tag i{width:7px;height:7px;border-radius:50%;background:var(--sky)}
-.post-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.post h3{font-size:1.16rem;font-weight:600;letter-spacing:-.01em;line-height:1.32;color:var(--ink)}
-.post-link{margin-top:auto;padding-top:18px;display:inline-flex;align-items:center;gap:8px;
-  font-size:.9rem;font-weight:600;color:var(--ink-soft);transition:gap .3s ease,color .3s ease}
-.post-link svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.9;fill:none}
-.post:hover .post-link{color:var(--ink);gap:12px}
-
-/* ============================================================ FOOTER */
-.contact{margin-top:clamp(90px,13vw,170px);text-align:center;padding:clamp(46px,7vw,92px) 0 clamp(40px,5vw,62px)}
-.contact-title{font-family:var(--display);font-weight:200;letter-spacing:-.035em;line-height:1.04;
-  font-size:clamp(2rem,5vw,3.7rem)}
-.contact-link{display:inline-block;margin-top:26px;font-family:var(--display);font-weight:300;
-  font-size:clamp(1.25rem,2.8vw,1.9rem);letter-spacing:-.02em;text-decoration:none;color:var(--ink);
-  border-bottom:1px solid var(--line);padding-bottom:6px;transition:border-color .3s ease,color .3s ease}
-.contact-link:hover{border-color:var(--ink);color:#22307f}
-.contact-foot{margin-top:44px;font-size:.8rem;color:var(--ink-faint);letter-spacing:.04em}
+/* ============================================================ CONTACT (matches the CRM portfolio) */
+.glass{background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--glass-border);box-shadow:var(--shadow-sm)}
+.contact{margin-top:clamp(90px,13vw,170px);padding-bottom:clamp(40px,5vw,62px)}
+.contact h2{font-family:var(--display);font-weight:200;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;letter-spacing:-.035em}
+.contact-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(20px,3vw,36px);margin-top:clamp(24px,4vh,40px);align-items:start}
+.contact-card{border-radius:22px;padding:clamp(20px,2.6vw,30px);display:grid;gap:14px}
+.contact-intro{color:var(--ink-soft);font-size:.98rem;line-height:1.6}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:grid;gap:8px}
+.field span{font-weight:600;font-size:.9rem}
+.field input,.field textarea{width:100%;font:inherit;font-size:.95rem;color:var(--ink);
+  background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+  transition:border-color .25s ease,box-shadow .25s ease,background .25s ease}
+.field textarea{resize:vertical;min-height:96px}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:#fff;box-shadow:0 0 0 4px rgba(132,205,238,.45)}
+.field input:user-invalid,.field textarea:user-invalid{border-color:#c2410c}
+.send{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:none;cursor:pointer;
+  font:inherit;font-weight:600;font-size:1rem;color:#fff;padding:15px 20px;border-radius:12px;
+  background:linear-gradient(90deg,var(--ink),#3a57c4);box-shadow:0 18px 34px -18px rgba(27,41,120,.8);
+  transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+.send:hover{transform:translateY(-2px);box-shadow:0 22px 40px -18px rgba(27,41,120,.9)}
+.send:focus-visible,.reach-card:focus-visible,.mark-tag:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.send svg{width:18px;height:18px;stroke:#fff;stroke-width:1.8;fill:none;stroke-linejoin:round}
+.form-note{min-height:1.2em;font-size:.86rem;color:var(--ink-soft)}
+.form-note:empty{display:none}
+.reach{display:grid;gap:14px}
+.reach-label{font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:2px}
+.reach-card{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;text-decoration:none;
+  transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}
+.reach-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.reach-ic{flex:none;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:rgba(132,205,238,.28);border:1px solid rgba(27,41,120,.12)}
+.reach-ic svg{width:20px;height:20px;stroke:var(--ink);stroke-width:1.7;fill:none}
+.reach-ic svg.filled{fill:var(--ink);stroke:none}
+.reach-text{display:grid;gap:2px;min-width:0}
+.reach-text small{font-size:.8rem;color:var(--ink-soft)}
+.reach-text b{font-weight:600;font-size:.98rem;overflow-wrap:anywhere}
+.foot{margin-top:clamp(28px,4vh,44px);font-size:.8rem;color:var(--ink-faint);letter-spacing:.04em;text-align:center}
 
 /* ============================================================ RESPONSIVE */
 @media (max-width:720px){
   .topbar{padding:20px}
   .wrap{padding:0 20px}
-  .blog-grid{grid-template-columns:1fr}
+  .finder{flex-direction:column;border-radius:24px}
+  .finder select{width:100%}
 }
+@media (max-width:900px){ .contact-grid{grid-template-columns:1fr} }
+@media (max-width:640px){ .field-row{grid-template-columns:1fr} }
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto}
   .reveal,.stagger>*{opacity:1!important;transform:none!important;transition:none!important}
@@ -195,138 +214,80 @@ a{color:inherit}
   <!-- ===================== HERO ===================== -->
   <header class="hero reveal">
     <h1 class="hero-title">More revenue, less manual work.<br><em>Built to run itself.</em></h1>
-    <p class="hero-sub">I connect the tools you already use into automations that capture leads, qualify them, and move revenue — quietly, in the background, without the busywork.</p>
+    <p class="hero-sub">Workloads that can run on autopilot should, freeing you up to focus on revenue.</p>
 
     <!-- ===================== TOOLS ===================== -->
     <div class="tools">
       <p class="tools-label">Built with</p>
       <div class="tools-row stagger">
-
-        <div class="tool" title="n8n">
-          <svg viewBox="0 0 46 24" fill="none" aria-hidden="true">
-            <path d="M11 12l9-5M11 12l9 5M26 7l9 5M26 17l9-5" stroke="#EA4B71" stroke-width="1.7"/>
-            <circle cx="7" cy="12" r="5" fill="#EA4B71"/>
-            <circle cx="23" cy="7" r="4" fill="#EA4B71"/>
-            <circle cx="23" cy="17" r="4" fill="#EA4B71"/>
-            <circle cx="39" cy="12" r="5" fill="#EA4B71"/>
-          </svg>
-          <span>n8n</span>
-        </div>
-
-        <div class="tool" title="Make">
-          <svg viewBox="0 0 30 24" aria-hidden="true">
-            <rect x="1" y="2" width="6" height="20" rx="3" fill="#6D4AFF"/>
-            <path d="M12 2h5v20l-5-7z" fill="#6D4AFF" opacity=".92"/>
-            <path d="M22 2l6 9-6 11z" fill="#6D4AFF" opacity=".78"/>
-          </svg>
-          <span>Make</span>
-        </div>
-
-        <div class="tool" title="HubSpot">
-          <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
-            <circle cx="12.5" cy="18" r="6" stroke="#FF7A59" stroke-width="2.4"/>
-            <path d="M18.5 13.5l3-4.5" stroke="#FF7A59" stroke-width="2.4" stroke-linecap="round"/>
-            <circle cx="22.5" cy="7" r="3.2" fill="#FF7A59"/>
-            <path d="M12.5 12V5.5" stroke="#FF7A59" stroke-width="2.4" stroke-linecap="round"/>
-            <circle cx="12.5" cy="4" r="1.9" fill="#FF7A59"/>
-          </svg>
-          <span>HubSpot</span>
-        </div>
-
-        <div class="tool" title="ManyChat">
-          <svg viewBox="0 0 28 26" aria-hidden="true">
-            <path d="M4 3h20a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H12.5L6 23v-5H4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" fill="#2C6BF6"/>
-            <circle cx="9" cy="11" r="1.9" fill="#fff"/><circle cx="14" cy="11" r="1.9" fill="#fff"/><circle cx="19" cy="11" r="1.9" fill="#fff"/>
-          </svg>
-          <span>ManyChat</span>
-        </div>
-
-        <div class="tool" title="Claude">
-          <svg viewBox="0 0 28 28" aria-hidden="true">
-            <g stroke="#D97757" stroke-width="2.1" stroke-linecap="round">
-              <path d="M14 3v7M14 18v7M3 14h7M18 14h7M6.2 6.2l5 5M16.8 16.8l5 5M21.8 6.2l-5 5M11.2 16.8l-5 5"/>
-            </g>
-          </svg>
-          <span>Claude</span>
-        </div>
-
+        <div class="tool"><svg class="tool-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4B71" d="M21.4737 5.6842c-1.1772 0-2.1663.8051-2.4468 1.8947h-2.8955c-1.235 0-2.289.893-2.492 2.111l-.1038.623a1.263 1.263 0 0 1-1.246 1.0555H11.289c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947s-2.1663.8051-2.4467 1.8947H4.973c-.2805-1.0896-1.2696-1.8947-2.4468-1.8947C1.1311 9.4737 0 10.6047 0 12s1.131 2.5263 2.5263 2.5263c1.1772 0 2.1663-.8051 2.4468-1.8947h1.4223c.2804 1.0896 1.2696 1.8947 2.4467 1.8947 1.1772 0 2.1663-.8051 2.4468-1.8947h1.0008a1.263 1.263 0 0 1 1.2459 1.0555l.1038.623c.203 1.218 1.257 2.111 2.492 2.111h.3692c.2804 1.0895 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263c-1.1772 0-2.1664.805-2.4468 1.8947h-.3692a1.263 1.263 0 0 1-1.246-1.0555l-.1037-.623A2.52 2.52 0 0 0 13.9607 12a2.52 2.52 0 0 0 .821-1.4794l.1038-.623a1.263 1.263 0 0 1 1.2459-1.0555h2.8955c.2805 1.0896 1.2696 1.8947 2.4468 1.8947 1.3952 0 2.5263-1.131 2.5263-2.5263s-1.131-2.5263-2.5263-2.5263m0 1.2632a1.263 1.263 0 0 1 1.2631 1.2631 1.263 1.263 0 0 1-1.2631 1.2632 1.263 1.263 0 0 1-1.2632-1.2632 1.263 1.263 0 0 1 1.2632-1.2631M2.5263 10.7368A1.263 1.263 0 0 1 3.7895 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 1.2632 12a1.263 1.263 0 0 1 1.2631-1.2632m6.3158 0A1.263 1.263 0 0 1 10.1053 12a1.263 1.263 0 0 1-1.2632 1.2632A1.263 1.263 0 0 1 7.579 12a1.263 1.263 0 0 1 1.2632-1.2632m10.1053 3.7895a1.263 1.263 0 0 1 1.2631 1.2632 1.263 1.263 0 0 1-1.2631 1.2631 1.263 1.263 0 0 1-1.2632-1.2631 1.263 1.263 0 0 1 1.2632-1.2632"/></svg><span>n8n</span></div>
+        <div class="tool"><svg class="tool-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6D00CC" d="M13.38 3.498c-.27 0-.511.19-.566.465L9.85 18.986a.578.578 0 0 0 .453.678l4.095.826a.58.58 0 0 0 .682-.455l2.963-15.021a.578.578 0 0 0-.453-.678l-4.096-.826a.589.589 0 0 0-.113-.012zm-5.876.098a.576.576 0 0 0-.516.318L.062 17.697a.575.575 0 0 0 .256.774l3.733 1.877a.578.578 0 0 0 .775-.258l6.926-13.781a.577.577 0 0 0-.256-.776L7.762 3.658a.571.571 0 0 0-.258-.062zm11.74.115a.576.576 0 0 0-.576.576v15.426c0 .318.258.578.576.578h4.178a.58.58 0 0 0 .578-.578V4.287a.578.578 0 0 0-.578-.576Z"/></svg><span>Make</span></div>
+        <div class="tool"><svg class="tool-ic" viewBox="0 0 24 24" aria-hidden="true"><g stroke="#FF4F00" stroke-width="3.6" stroke-linecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></g><circle cx="12" cy="12" r="2.6" fill="#fff"/></svg><span>Zapier</span></div>
       </div>
     </div>
   </header>
 
-  <!-- ===================== BLOG ===================== -->
-  <section class="section">
-    <div class="section-head reveal">
-      <p class="eyebrow">Write-ups</p>
-      <h2>Automation, documented.</h2>
-      <p>Step-by-step builds from my Medium — real workflows you can read, copy, and ship.</p>
-    </div>
+  <!-- ===================== TEMPLATES ===================== -->
+  <section class="section templates" id="templates" aria-labelledby="templates-title">
+    <h2 class="templates-title reveal" id="templates-title">Workflow templates</h2>
 
-    <div class="blog-grid stagger">
+    <form class="finder reveal" role="search" onsubmit="return false">
+      <label class="finder-search">
+        <span class="sr-only">Search templates</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="tpl-q" type="search" placeholder="Search templates" autocomplete="off">
+      </label>
+      <label class="finder-cat">
+        <span class="sr-only">Category</span>
+        <select id="tpl-cat">
+          <option value="all">All</option>
+          <option value="crm">CRM</option>
+          <option value="lead-generation">Lead generation</option>
+          <option value="marketing">Marketing</option>
+        </select>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </label>
+    </form>
 
-      <a class="post" href="https://medium.com/@dilshisumedha17/how-to-automate-seo-blogging-with-n8n-and-ai-1f7339515ac0" target="_blank" rel="noopener">
-        <div class="post-cover">
-          <img src="1_Bvxi-EzF-JbJD1Cd6X9vHw.webp" alt="How to Automate SEO Blogging with n8n and AI" loading="lazy" onerror="this.style.display='none'">
-          <span class="post-tag"><i></i>n8n · AI</span>
-        </div>
-        <div class="post-body">
-          <h3>How to Automate SEO Blogging with n8n and AI</h3>
-          <span class="post-link">Read on Medium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="post" href="https://medium.com/@dilshisumedha17/how-to-automate-reddit-and-quora-content-creation-with-n8n-and-ai-712631ba1893" target="_blank" rel="noopener">
-        <div class="post-cover">
-          <img src="1_Cr2EuKmJBN9U1Ov485MxSw.webp" alt="How to Automate Reddit and Quora Content Creation with n8n and AI" loading="lazy" onerror="this.style.display='none'">
-          <span class="post-tag"><i></i>n8n · AI</span>
-        </div>
-        <div class="post-body">
-          <h3>How to Automate Reddit &amp; Quora Content Creation with n8n and AI</h3>
-          <span class="post-link">Read on Medium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="post" href="https://medium.com/@dilshisumedha17/automate-competitor-email-research-with-n8n-and-claude-1d6074a1b821" target="_blank" rel="noopener">
-        <div class="post-cover">
-          <img src="1_2ZXGvAs4LddtVx5y9D4Izw.webp" alt="Automate Competitor Email Research with n8n and Claude" loading="lazy" onerror="this.style.display='none'">
-          <span class="post-tag"><i></i>n8n · Claude</span>
-        </div>
-        <div class="post-body">
-          <h3>Automate Competitor Email Research with n8n and Claude</h3>
-          <span class="post-link">Read on Medium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="post" href="https://medium.com/@dilshisumedha17/turn-instagram-comments-into-leads-with-manychat-e9e99165d136" target="_blank" rel="noopener">
-        <div class="post-cover">
-          <img src="1__waHBAsb6LXhQ5xk_lnjZQ.webp" alt="Turn Instagram Comments Into Leads with ManyChat" loading="lazy" onerror="this.style.display='none'">
-          <span class="post-tag"><i></i>ManyChat</span>
-        </div>
-        <div class="post-body">
-          <h3>Turn Instagram Comments Into Leads with ManyChat</h3>
-          <span class="post-link">Read on Medium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-      <a class="post" href="https://medium.com/@dilshisumedha17/building-a-lead-scoring-sales-handoff-workflow-in-hubspot-6b856a25cd3d" target="_blank" rel="noopener">
-        <div class="post-cover">
-          <img src="1_h1T12IVNI9lCBccnrk6Elw.webp" alt="Building a Lead Scoring + Sales Handoff Workflow in HubSpot" loading="lazy" onerror="this.style.display='none'">
-          <span class="post-tag"><i></i>HubSpot</span>
-        </div>
-        <div class="post-body">
-          <h3>Building a Lead Scoring + Sales Handoff Workflow in HubSpot</h3>
-          <span class="post-link">Read on Medium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-      </a>
-
-    </div>
+    <!-- Template cards go here. Give each one class="template" and data-category="crm|lead-generation|marketing". -->
+    <div class="template-grid" id="tpl-grid"></div>
+    <p class="template-empty" id="tpl-empty" aria-live="polite"></p>
   </section>
 
   <!-- ===================== CONTACT ===================== -->
-  <footer class="contact reveal">
-    <h2 class="contact-title">Got a workflow<br>worth automating?</h2>
-    <a class="contact-link" href="mailto:dilshisumedha17@gmail.com">dilshisumedha17@gmail.com</a>
-    <p class="contact-foot">© 2026 Dilshi Sumedha · Marketing Automation</p>
+  <footer class="contact reveal" id="contact">
+    <h2>Let's connect</h2>
+
+    <div class="contact-grid">
+      <!-- No server: on submit this opens the visitor's email app with the message filled in -->
+      <form class="contact-card glass" id="contact-form" novalidate>
+        <p class="contact-intro">Open to freelance projects, consulting, and automation work. Send a message and I usually reply within 24 hours.</p>
+        <div class="field-row">
+          <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required></label>
+          <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <label class="field"><span>Message</span><textarea name="message" rows="4" required></textarea></label>
+        <button class="send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>
+          Send Message
+        </button>
+        <p class="form-note" aria-live="polite"></p>
+      </form>
+
+      <aside class="reach">
+        <p class="reach-label">Or reach me on</p>
+        <a class="reach-card glass" href="mailto:dilshisumedha17@gmail.com">
+          <span class="reach-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span class="reach-text"><small>Contact me via email:</small><b>dilshisumedha17@gmail.com</b></span>
+        </a>
+        <a class="reach-card glass" href="https://www.linkedin.com/in/dilshi-sumedha-8b233a220" target="_blank" rel="noopener">
+          <span class="reach-ic"><svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span>
+          <span class="reach-text"><small>LinkedIn</small><b>/in/dilshi-sumedha-8b233a220</b></span>
+        </a>
+      </aside>
+    </div>
+
+    <p class="foot">© 2026 Dilshi Sumedha · Marketing Automation</p>
   </footer>
 
 </main>
@@ -362,6 +323,40 @@ a{color:inherit}
       field.style.transform = 'translate(' + cx.toFixed(2) + 'px,' + cy.toFixed(2) + 'px)';
       requestAnimationFrame(loop);
     })();
+  })();
+
+  /* template finder: filters .template cards by text and category (cards arrive in a later update) */
+  (function(){
+    var q = document.getElementById('tpl-q'), cat = document.getElementById('tpl-cat'),
+        grid = document.getElementById('tpl-grid'), empty = document.getElementById('tpl-empty');
+    if(!q || !cat || !grid) return;
+    function run(){
+      var term = q.value.trim().toLowerCase(), c = cat.value, shown = 0;
+      grid.querySelectorAll('.template').forEach(function(card){
+        var ok = (c === 'all' || card.dataset.category === c) && (!term || card.textContent.toLowerCase().indexOf(term) > -1);
+        card.hidden = !ok; if(ok) shown++;
+      });
+      var total = grid.querySelectorAll('.template').length;
+      empty.textContent = total ? 'No templates match your search.' : 'Templates are on the way.';
+      empty.hidden = shown > 0;
+    }
+    q.addEventListener('input', run); cat.addEventListener('change', run); run();
+  })();
+
+  /* contact form: no server, so hand the message to the visitor's email app */
+  (function(){
+    var form = document.getElementById('contact-form');
+    if(!form) return;
+    var note = form.querySelector('.form-note');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.reportValidity()) return;
+      var name = form.name.value.trim(), email = form.email.value.trim(), msg = form.message.value.trim();
+      var subject = 'Marketing automation enquiry from ' + name;
+      var body = msg + '\n\n' + name + ' (' + email + ')';
+      window.location.href = 'mailto:dilshisumedha17@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      note.textContent = 'Opening your email app. If nothing happens, email dilshisumedha17@gmail.com directly.';
+    });
   })();
 
   /* reveal on scroll */
