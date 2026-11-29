@@ -174,7 +174,10 @@ a{color:inherit}
   background:var(--ink-faint);opacity:.35;
   -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 6h6v4H4zM14 14h6v4h-6zM14 4h6v4h-6zM10 8h2v8h2M12 6h2'/%3E%3C/svg%3E") center/contain no-repeat;
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 6h6v4H4zM14 14h6v4h-6zM14 4h6v4h-6zM10 8h2v8h2M12 6h2'/%3E%3C/svg%3E") center/contain no-repeat}
-.template-cover img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block;
+/* previews are wide n8n canvas screenshots: show them whole on a matching canvas grey, below the tag */
+.template-grid .template .template-cover:has(img){background:#f0f0f0;aspect-ratio:16/9}
+.template-grid .template .template-cover:has(img)::before{display:none}
+.template-cover img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;display:block;padding:8px;
   transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .template:hover .template-cover img{transform:scale(1.04)}
 .template-tag{position:absolute;z-index:2;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;
@@ -344,7 +347,7 @@ a{color:inherit}
     <div class="template-grid stagger" id="tpl-grid">
       <a class="template" data-category="marketing" href="https://n8n.io/workflows/20403" target="_blank" rel="noopener">
         <div class="template-cover">
-          <img src="templates/seo-blog-wordpress.webp" alt="Preview of the Generate SEO blog posts with Claude and save drafts to WordPress workflow" loading="lazy" onerror="this.remove()">
+          <img src="Generate%20SEO%20blog%20posts%20with%20Claude%20and%20save%20drafts%20to%20WordPress.png" alt="Preview of the Generate SEO blog posts with Claude and save drafts to WordPress workflow" loading="lazy" onerror="this.remove()">
           <span class="template-tag"><i></i>Marketing</span>
         </div>
         <div class="template-body">
@@ -355,7 +358,7 @@ a{color:inherit}
       </a>
       <a class="template" data-category="marketing" href="https://n8n.io/workflows/20616-analyze-competitor-marketing-emails-with-claude-and-google-sheets/" target="_blank" rel="noopener">
         <div class="template-cover">
-          <img src="templates/competitor-emails.webp" alt="Preview of the Analyze competitor marketing emails with Claude and Google Sheets workflow" loading="lazy" onerror="this.remove()">
+          <img src="Analyze%20competitor%20marketing%20emails%20with%20Claude%20and%20Google%20Sheets.png" alt="Preview of the Analyze competitor marketing emails with Claude and Google Sheets workflow" loading="lazy" onerror="this.remove()">
           <span class="template-tag"><i></i>Marketing</span>
         </div>
         <div class="template-body">
@@ -366,7 +369,7 @@ a{color:inherit}
       </a>
       <a class="template" data-category="marketing" href="https://n8n.io/workflows/20735" target="_blank" rel="noopener">
         <div class="template-cover">
-          <img src="templates/reddit-quora-posts.webp" alt="Preview of the Draft and review Reddit and Quora posts with Claude and Google Sheets workflow" loading="lazy" onerror="this.remove()">
+          <img src="Draft%20and%20review%20Reddit%20and%20Quora%20posts%20with%20Claude%20and%20Google%20Sheets.png" alt="Preview of the Draft and review Reddit and Quora posts with Claude and Google Sheets workflow" loading="lazy" onerror="this.remove()">
           <span class="template-tag"><i></i>Marketing</span>
         </div>
         <div class="template-body">
@@ -377,7 +380,7 @@ a{color:inherit}
       </a>
       <a class="template" data-category="lead-generation" href="https://n8n.io/workflows/20975" target="_blank" rel="noopener">
         <div class="template-cover">
-          <img src="templates/real-estate-inbox.webp" alt="Preview of the Triage real estate inbox leads and deals with Gmail, Gemini, and Google Sheets workflow" loading="lazy" onerror="this.remove()">
+          <img src="Triage%20real%20estate%20inbox%20leads%20and%20deals%20with%20Gmail%2C%20Gemini%2C%20and%20Google%20Sheets.png" alt="Preview of the Triage real estate inbox leads and deals with Gmail, Gemini, and Google Sheets workflow" loading="lazy" onerror="this.remove()">
           <span class="template-tag"><i></i>Lead generation</span>
         </div>
         <div class="template-body">
@@ -388,7 +391,7 @@ a{color:inherit}
       </a>
       <a class="template" data-category="crm" href="https://n8n.io/workflows/21743" target="_blank" rel="noopener">
         <div class="template-cover">
-          <img src="templates/hubspot-lead-qualification.webp" alt="Preview of the Automate HubSpot lead qualification with CRM tasks, alerts, and follow-up reminders workflow" loading="lazy" onerror="this.remove()">
+          <img src="Automate%20HubSpot%20lead%20qualification%20with%20CRM%20tasks%2C%20alerts%2C%20and%20follow-up%20reminders.png" alt="Preview of the Automate HubSpot lead qualification with CRM tasks, alerts, and follow-up reminders workflow" loading="lazy" onerror="this.remove()">
           <span class="template-tag"><i></i>CRM</span>
         </div>
         <div class="template-body">
