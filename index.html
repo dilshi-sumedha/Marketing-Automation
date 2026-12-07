@@ -79,6 +79,7 @@ a{color:inherit}
 .stagger.in>*:nth-child(3){transition-delay:.12s}
 .stagger.in>*:nth-child(4){transition-delay:.18s}
 .stagger.in>*:nth-child(5){transition-delay:.24s}
+.stagger.in>*:nth-child(6){transition-delay:.30s}
 
 /* ============================================================ TOP BAR */
 .topbar{display:flex;align-items:center;justify-content:space-between;padding:26px 28px;max-width:1180px;margin:0 auto}
@@ -169,6 +170,7 @@ a{color:inherit}
 .template:nth-child(3) .template-cover{background:linear-gradient(135deg,#dcecfb 0%,#c7d2f3 100%)}
 .template:nth-child(4) .template-cover{background:linear-gradient(135deg,#dcebff 0%,#aecbfa 100%)}
 .template:nth-child(5) .template-cover{background:linear-gradient(135deg,#fde8df 0%,#bfe0f2 100%)}
+.template:nth-child(6) .template-cover{background:linear-gradient(135deg,#e4f6ec 0%,#b9dcf3 100%)}
 /* fallback mark shows until the preview image loads (or if it is missing) */
 .template-cover::before{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;transform:translate(-50%,-50%);
   background:var(--ink-faint);opacity:.35;
@@ -283,6 +285,9 @@ a{color:inherit}
   <symbol id="i-hubspot" viewBox="0 0 24 24"><path fill="#FF7A59" d="M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"/></symbol>
   <symbol id="i-reddit" viewBox="0 0 24 24"><path fill="#FF4500" d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></symbol>
   <symbol id="i-quora" viewBox="0 0 24 24"><path fill="#B92B27" d="M7.3799.9483A11.9628 11.9628 0 0 1 21.248 19.5397l2.4096 2.4225c.7322.7362.21 1.9905-.8272 1.9905l-10.7105.01a12.52 12.52 0 0 1-.304 0h-.02A11.9628 11.9628 0 0 1 7.3818.9503Zm7.3217 4.428a7.1717 7.1717 0 1 0-5.4873 13.2512 7.1717 7.1717 0 0 0 5.4883-13.2511Z"/></symbol>
+  <symbol id="i-slack" viewBox="0 0 24 24"><path fill="#4A154B" d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol>
+  <symbol id="i-clay" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#1B2978"/><text x="12" y="16.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">C</text></symbol>
+  <symbol id="i-heyreach" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#5B5BD6"/><text x="12" y="16.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">H</text></symbol>
 </svg>
 
 <div class="bg-field" aria-hidden="true">
@@ -397,6 +402,17 @@ a{color:inherit}
         <div class="template-body">
           <ul class="template-icons" aria-label="Tools used"><li class="ic" title="n8n"><svg aria-hidden="true"><use href="#i-n8n"/></svg><span class="sr-only">n8n</span></li><li class="ic" title="HubSpot"><svg aria-hidden="true"><use href="#i-hubspot"/></svg><span class="sr-only">HubSpot</span></li></ul>
           <h3>Automate HubSpot lead qualification with CRM tasks, alerts, and follow-up reminders</h3>
+          <span class="template-link">View on n8n <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="template" data-category="lead-generation" href="https://n8n.io/workflows/23943-find-high-intent-prospects-from-job-boards-with-clay-heyreach-and-slack/" target="_blank" rel="noopener">
+        <div class="template-cover">
+          <img src="Find%20high-intent%20prospects%20from%20job%20boards%20with%20Clay%2C%20HeyReach%20and%20Slack.png" alt="Preview of the Find high-intent prospects from job boards with Clay, HeyReach and Slack workflow" loading="lazy" onerror="this.remove()">
+          <span class="template-tag"><i></i>Lead generation</span>
+        </div>
+        <div class="template-body">
+          <ul class="template-icons" aria-label="Tools used"><li class="ic" title="n8n"><svg aria-hidden="true"><use href="#i-n8n"/></svg><span class="sr-only">n8n</span></li><li class="ic" title="Clay"><svg aria-hidden="true"><use href="#i-clay"/></svg><span class="sr-only">Clay</span></li><li class="ic" title="HeyReach"><svg aria-hidden="true"><use href="#i-heyreach"/></svg><span class="sr-only">HeyReach</span></li><li class="ic" title="Slack"><svg aria-hidden="true"><use href="#i-slack"/></svg><span class="sr-only">Slack</span></li></ul>
+          <h3>Find high-intent prospects from job boards with Clay, HeyReach and Slack</h3>
           <span class="template-link">View on n8n <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a>
