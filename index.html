@@ -189,6 +189,7 @@ a{color:inherit}
 .template-tag i{width:7px;height:7px;border-radius:50%;background:var(--sky)}
 .template[data-category="crm"] .template-tag i{background:#FF7A59}
 .template[data-category="lead-generation"] .template-tag i{background:#34A853}
+.template[data-category="finance"] .template-tag i{background:#F5A524}
 .template-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
 .template-icons{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .template-icons .ic{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;
@@ -289,6 +290,8 @@ a{color:inherit}
   <symbol id="i-clay" viewBox="0 0 24 24"><image href="logo-clay.png" width="24" height="24"/></symbol>
   <symbol id="i-heyreach" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#5B5BD6"/><text x="12" y="16.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">H</text></symbol>
   <symbol id="i-unipile" viewBox="0 0 24 24"><image href="logo-unipile.png" width="24" height="24"/></symbol>
+  <symbol id="i-googledrive" viewBox="0 0 24 24"><image href="https://www.gstatic.com/images/branding/product/1x/drive_2020q4_48dp.png" width="24" height="24"/></symbol>
+  <symbol id="i-openai" viewBox="0 0 24 24"><image href="https://www.google.com/s2/favicons?domain=openai.com&amp;sz=64" width="24" height="24"/></symbol>
 </svg>
 
 <div class="bg-field" aria-hidden="true">
@@ -342,6 +345,7 @@ a{color:inherit}
         <select id="tpl-cat">
           <option value="all">All</option>
           <option value="crm">CRM</option>
+          <option value="finance">Finance</option>
           <option value="lead-generation">Lead generation</option>
           <option value="marketing">Marketing</option>
         </select>
@@ -349,7 +353,7 @@ a{color:inherit}
       </label>
     </form>
 
-    <!-- Template cards go here. Give each one class="template" and data-category="crm|lead-generation|marketing". -->
+    <!-- Template cards go here. Give each one class="template" and data-category="crm|finance|lead-generation|marketing". -->
     <div class="template-grid stagger" id="tpl-grid">
       <a class="template" data-category="marketing" href="https://n8n.io/workflows/20403" target="_blank" rel="noopener">
         <div class="template-cover">
@@ -425,6 +429,17 @@ a{color:inherit}
         <div class="template-body">
           <ul class="template-icons" aria-label="Tools used"><li class="ic" title="n8n"><svg aria-hidden="true"><use href="#i-n8n"/></svg><span class="sr-only">n8n</span></li><li class="ic" title="Clay"><svg aria-hidden="true"><use href="#i-clay"/></svg><span class="sr-only">Clay</span></li><li class="ic" title="Google Sheets"><svg aria-hidden="true"><use href="#i-googlesheets"/></svg><span class="sr-only">Google Sheets</span></li><li class="ic" title="Unipile"><svg aria-hidden="true"><use href="#i-unipile"/></svg><span class="sr-only">Unipile</span></li><li class="ic" title="Slack"><svg aria-hidden="true"><use href="#i-slack"/></svg><span class="sr-only">Slack</span></li></ul>
           <h3>Find and outreach to high-intent prospects with Clay, Google Sheets and Unipile</h3>
+          <span class="template-link">View template <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+      <a class="template" data-category="finance" href="https://dilshi-sumedha.github.io/allocate-freelancer-invoices-to-projects-and-track-budgets-with-openai-slack-and-google-sheets/" target="_blank" rel="noopener">
+        <div class="template-cover">
+          <img src="Allocate%20freelancer%20invoices%20to%20projects%20and%20track%20budgets%20with%20OpenAI%2C%20Slack%20and%20Google%20Sheets.png" alt="Preview of the Allocate freelancer invoices to projects and track budgets with OpenAI, Slack and Google Sheets workflow" loading="lazy" onerror="this.remove()">
+          <span class="template-tag"><i></i>Finance</span>
+        </div>
+        <div class="template-body">
+          <ul class="template-icons" aria-label="Tools used"><li class="ic" title="n8n"><svg aria-hidden="true"><use href="#i-n8n"/></svg><span class="sr-only">n8n</span></li><li class="ic" title="Google Drive"><svg aria-hidden="true"><use href="#i-googledrive"/></svg><span class="sr-only">Google Drive</span></li><li class="ic" title="OpenAI"><svg aria-hidden="true"><use href="#i-openai"/></svg><span class="sr-only">OpenAI</span></li><li class="ic" title="Slack"><svg aria-hidden="true"><use href="#i-slack"/></svg><span class="sr-only">Slack</span></li><li class="ic" title="Google Sheets"><svg aria-hidden="true"><use href="#i-googlesheets"/></svg><span class="sr-only">Google Sheets</span></li></ul>
+          <h3>Allocate freelancer invoices to projects and track budgets with OpenAI, Slack and Google Sheets</h3>
           <span class="template-link">View template <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </a>
