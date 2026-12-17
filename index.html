@@ -224,6 +224,30 @@ main.deck.wrap{padding-top:var(--nav-h)}
   background:#0A84FF;box-shadow:0 18px 34px -18px rgba(10,132,255,.9);
   transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease,opacity .3s ease}
 .chat-start:hover{transform:translateY(-2px);box-shadow:0 22px 40px -18px rgba(10,132,255,1)}
+/* living border: a light that travels around the button, a soft glow that follows it,
+   a gentle float, and a shine that sweeps across on hover */
+@property --ring{syntax:"<angle>";inherits:false;initial-value:0deg}
+.chat-start{position:relative;isolation:isolate;background:transparent;animation:cta-float 4.5s ease-in-out infinite}
+.chat-start::before,.chat-start::after{content:"";position:absolute;inset:-3px;border-radius:inherit;z-index:-1;pointer-events:none;
+  background:conic-gradient(from var(--ring),#0A84FF 0deg,#84cdee 70deg,#fff 110deg,#84cdee 150deg,#0A84FF 220deg,#1B2978 290deg,#0A84FF 360deg);
+  animation:cta-ring 3.2s linear infinite}
+.chat-start::before{z-index:-2}
+.chat-start::after{inset:-6px;z-index:-3;filter:blur(14px);opacity:.55;transition:opacity .35s ease}
+.chat-start .cta-fill{position:absolute;inset:0;border-radius:inherit;background:#0A84FF;z-index:-1;overflow:hidden}
+.chat-start .cta-fill::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);transition:left .7s ease}
+.chat-start:hover .cta-fill::after{left:120%}
+.chat-start:hover::after{opacity:.9}
+.chat-start:hover{animation-play-state:paused}
+.chat-start svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.chat-start:hover svg{transform:rotate(-12deg) scale(1.1)}
+.chat-start:active{transform:translateY(0) scale(.97)}
+@keyframes cta-ring{to{--ring:360deg}}
+@keyframes cta-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){
+  .chat-start,.chat-start::before,.chat-start::after{animation:none}
+  .chat-start .cta-fill::after{display:none}
+}
 .chat-start svg{width:20px;height:20px;fill:#fff}
 .chat-start[hidden]{display:none}
 .chat-start:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
@@ -533,6 +557,7 @@ main.deck.wrap{padding-top:var(--nav-h)}
     <p class="contact-intro">Open to freelance projects, consulting, and automation work. Send a message and I usually reply within 24 hours.</p>
 
     <button class="chat-start" type="button" id="chat-start" aria-controls="chat" aria-expanded="false">
+      <span class="cta-fill" aria-hidden="true"></span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c5 0 9 3.4 9 7.6s-4 7.6-9 7.6c-.9 0-1.8-.1-2.6-.3L5 20l1-3.6C4.2 15 3 13 3 10.6 3 6.4 7 3 12 3z"/></svg>
       Start a conversation
     </button>
