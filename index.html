@@ -388,11 +388,6 @@ main.deck.wrap{padding-top:var(--nav-h)}
 .chat-fab:hover svg{transform:rotate(-10deg) scale(1.06)}
 .chat-fab:active{transform:scale(.94)}
 .chat-fab:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
-.chat-fab-tip{position:absolute;right:calc(100% + 12px);top:50%;white-space:nowrap;pointer-events:none;
-  font-size:.85rem;font-weight:600;color:var(--ink);background:#fff;border:1px solid rgba(27,41,120,.1);
-  padding:8px 14px;border-radius:100px;box-shadow:0 10px 24px -14px rgba(27,41,120,.5);
-  opacity:0;transform:translate(6px,-50%);transition:opacity .25s ease,transform .3s cubic-bezier(.2,.7,.2,1)}
-@media (hover:hover){.chat-fab:hover .chat-fab-tip,.chat-fab:focus-visible .chat-fab-tip{opacity:1;transform:translate(0,-50%)}}
 @keyframes fab-ping{0%{opacity:.7;transform:scale(1)}60%,100%{opacity:0;transform:scale(1.45)}}
 @media (max-width:720px){.chat-fab{width:52px;height:52px;right:max(16px,calc(env(safe-area-inset-right) + 12px));bottom:max(16px,calc(env(safe-area-inset-bottom) + 12px))}
   .chat-fab svg{width:24px;height:24px}}
@@ -625,7 +620,6 @@ main.deck.wrap{padding-top:var(--nav-h)}
 
 <a class="chat-fab" id="chat-fab" href="#contact" aria-label="Let's connect: start a conversation">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c4.7 0 8.5 3.2 8.5 7.2s-3.8 7.2-8.5 7.2c-.9 0-1.8-.1-2.6-.3L5 19.8l1.1-3.6C4.4 14.9 3.5 12.9 3.5 10.7c0-4 3.8-7.2 8.5-7.2z"/><path d="M8.4 10.8h.01M12 10.8h.01M15.6 10.8h.01" stroke-width="2.4"/></svg>
-  <span class="chat-fab-tip" aria-hidden="true">Let's connect</span>
 </a>
 
 <footer class="site-foot">
