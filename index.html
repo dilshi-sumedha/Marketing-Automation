@@ -650,7 +650,9 @@ a{color:inherit}
           return;
         }
         data.email = v;
-        say('Got it. What would you like to talk about?').then(function(){ ask('message'); });
+        say('Thanks!')
+          .then(function(){ return say('Go ahead and write your message, and feel free to share as much as you like.'); })
+          .then(function(){ ask('message'); });
       } else if(step === 'message'){
         data.message = v; deliver();
       }
